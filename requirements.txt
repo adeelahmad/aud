@@ -8,7 +8,7 @@ requests==2.31.0
 python-dotenv==1.0.1
 aiofiles==23.2.1
 pydub==0.25.1
-python-multipart==0.0.9
+python-multipart==0.0.18
 ffmpeg-python==0.2.0
 psycopg2-binary==2.9.9
 numpy>=1.26.0  # Updated for Python 3.12 compatibility
