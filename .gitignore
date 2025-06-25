@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Ignore Python virtual environments
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+# Environment variables
+.env
+
+# Streamlit
+.streamlit/  # Uncommented to include Streamlit config in repository
+
+# IDE specific files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Session files
+.session_data
+*.session
+
+# Temporary audio files
+*.wav.tmp
+
+# Log files
+*.log
+
+# Large binary files
+tools/ffmpeg/
+tools/ffmpeg.zip
+tools/ffmpeg-7.1-full_build/
+
+# Audio and transcription files
+*.mp3
+*.wav
+*.flac
+*.ogg
+*.m4a
+*.mp4
+transcriptions/
+temp/
