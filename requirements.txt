@@ -17,7 +17,7 @@ numpy>=1.26.0  # Updated for Python 3.12 compatibility
 groq==0.4.1
 
 # Streamlit dependencies
-streamlit==1.31.1
+streamlit==1.54.0
 streamlit_antd_components==0.3.2
 audio-recorder-streamlit
 extra-streamlit-components==0.1.60
